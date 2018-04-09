@@ -25,7 +25,8 @@
 # Leistungsformen
 
 ## Wirkleistung
-Leistung, die von Verbraucher konsumiert wird. Bsp. Motor setzt Leistung in mechanische Arbeit um. 
+Die elektrische Leistung, die am Ende tatsächlich beim Verbraucher ankommt, wird als Wirkleistung bezeichnet. 
+Sie verrichtet physikalisch gesehen Arbeit.
 P [W] Watt.
 
 ## Blindleistung
