@@ -27,7 +27,7 @@
 ## Wirkleistung
 Die elektrische Leistung, die am Ende tatsächlich beim Verbraucher ankommt, wird als Wirkleistung bezeichnet. 
 Sie verrichtet physikalisch gesehen Arbeit.
-P [W] Watt.
+* P [W] Watt.
 
 ## Blindleistung
 
