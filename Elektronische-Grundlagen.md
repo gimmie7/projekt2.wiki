@@ -1,3 +1,10 @@
+## Ohmsche Widerstände
+
+* Spannung und Strom sind in Phase
+* Keine Phasenverschiebung
+
+![](https://www.lernhelfer.de/sites/default/files/lexicon/image/BWS-PHY2-0414-06.gif)
+
 ## Induktive Widerstände
 
 * Spannung eilt der Stromstärke um 90° voraus.
