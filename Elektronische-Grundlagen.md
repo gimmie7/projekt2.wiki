@@ -37,6 +37,7 @@
 zurück in das Netz eingespeist wird und auf diese Weise zwischen Verbraucher und
 Erzeuger hin und her pendelt.
 * Bauelemente wie Spulen und Kondensatoren können Energie aufnehmen und nach einiger Zeit -phasenverschoben- wieder abgeben.
+* Die Blindleistung errechnet sich: Strom (U) * Spannung (I) *  Phasenverschiebung (sin phi).
 * Q [var] Voltampere Reaktiv.
 
 ## Scheinleistung
