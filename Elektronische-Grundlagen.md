@@ -45,4 +45,9 @@ Erzeuger hin und her pendelt.
 * Die Scheinleistung errechnet sich: Strom (U) * Spannung (I). 
 * S  [VA] Volt Ampere.
 
-
+## cos phi
+Der „Phasenwinkel“ cos phi liegt immer zwischen 0 und 1. Bei „ohmschen“ Verbrauchern, wie z.B.
+Glühlampen, ist cos phi = 1, hier ist die Scheinleistung identisch mit der Wirkleistung. Bei anderen
+Verbrauchern, z.B. LED Produkten, kann der cos phi sehr kleine Werte annehmen. Somit ist die
+„Wirkleistung“ nur ein kleiner Bruchteil der „Scheinleistung“. Der Rest der „Scheinleistung“ „verpufft“
+in der „Blindleistung“.
