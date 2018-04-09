@@ -1,3 +1,5 @@
+# Widerstände
+
 ## Ohmsche Widerstände
 
 * Spannung und Strom sind in Phase
@@ -19,5 +21,11 @@
 * Keine Energieumwandlung in nichtelektrische Energieformen, daher Blindwiderstand
 
 ![](https://www.lernhelfer.de/sites/default/files/lexicon/image/BWS-PHY2-0414-13.gif)
+
+# Leistungsformen
+
+## Wirkleistung
+## Blindleistung
+## Scheinleistung
 
 
