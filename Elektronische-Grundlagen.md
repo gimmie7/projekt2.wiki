@@ -25,8 +25,11 @@
 # Leistungsformen
 
 ## Wirkleistung
-Die elektrische Leistung, die am Ende tatsächlich beim Verbraucher ankommt, wird als Wirkleistung bezeichnet. 
-Sie verrichtet physikalisch gesehen Arbeit.
+
+* Die tatsächlich verbrauchte Leistung
+* Verrichtet physikalisch gesehen Arbeit
+* Setzt sich aus Schein- und Blindleistung zusammen.
+* Die Wirkleistung errechnet sich: Strom (U) * Spannung (I) * Phasenverschiebung (cos phi).
 * P [W] Watt.
 
 ## Blindleistung
