@@ -37,9 +37,12 @@
 zurück in das Netz eingespeist wird und auf diese Weise zwischen Verbraucher und
 Erzeuger hin und her pendelt.
 * Bauelemente wie Spulen und Kondensatoren können Energie aufnehmen und nach einiger Zeit -phasenverschoben- wieder abgeben.
+* Q [var] Voltampere Reaktiv.
 
 ## Scheinleistung
-Die Gesamtleistung, die bereitgestellt werden muss -Wirkleistung plus Blindleistung - bezeichnet man als Scheinleistung.
-S  [VA] Volt Ampere.
+* Leistung, die Gerät scheinbar aufnimmt.
+* Nicht die tatsächlich verbrauchte Leistung, die als Energieverbrauchüber die Stromrechnung abgerechnet wird
+* Die Scheinleistung errechnet sich: Strom (U) * Spannung (I). 
+* S  [VA] Volt Ampere.
 
 
