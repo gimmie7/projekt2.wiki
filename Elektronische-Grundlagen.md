@@ -25,7 +25,13 @@
 # Leistungsformen
 
 ## Wirkleistung
+Leistung, die von Verbraucher konsumiert wird. Bsp. Motor setzt Leistung in mechanische Arbeit um. 
+Einheit = Watt (W)
+
 ## Blindleistung
+
 ## Scheinleistung
+Die Gesamtleistung, die bereitgestellt werden muss -Wirkleistung plus Blindleistung - bezeichnet man als Scheinleistung.
+Einheit = Voltampere (VA)
 
 
