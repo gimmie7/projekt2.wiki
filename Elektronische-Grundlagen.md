@@ -1,1 +1,6 @@
 ## Induktive Widerstände
+
+Spannung eilt der Stromstärke um 90° voraus.
+![](https://www.lernhelfer.de/sites/default/files/lexicon/image/BWS-PHY2-0414-10.gif)
+
+## Kapazitive Widerstände
