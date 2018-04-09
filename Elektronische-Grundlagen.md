@@ -54,3 +54,5 @@ Verbrauchern, z.B. LED Produkten, kann der cos phi sehr kleine Werte annehmen. S
 in der „Blindleistung“.
 
 ![](https://www.der-wirtschaftsingenieur.de/bilder/etechnik/leistungsdreieck.PNG)
+
+## Bemerkungen
