@@ -32,6 +32,6 @@ P [W] Watt.
 
 ## Scheinleistung
 Die Gesamtleistung, die bereitgestellt werden muss -Wirkleistung plus Blindleistung - bezeichnet man als Scheinleistung.
-Einheit = Voltampere (VA)
+S  [VA] Volt Ampere.
 
 
