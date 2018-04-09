@@ -26,7 +26,7 @@
 
 ## Wirkleistung
 Leistung, die von Verbraucher konsumiert wird. Bsp. Motor setzt Leistung in mechanische Arbeit um. 
-Einheit = Watt (W)
+P [Watt (W)]
 
 ## Blindleistung
 
