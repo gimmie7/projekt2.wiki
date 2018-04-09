@@ -52,3 +52,5 @@ Glühlampen, ist cos phi = 1, hier ist die Scheinleistung identisch mit der Wirk
 Verbrauchern, z.B. LED Produkten, kann der cos phi sehr kleine Werte annehmen. Somit ist die
 „Wirkleistung“ nur ein kleiner Bruchteil der „Scheinleistung“. Der Rest der „Scheinleistung“ „verpufft“
 in der „Blindleistung“.
+
+![](https://www.der-wirtschaftsingenieur.de/bilder/etechnik/leistungsdreieck.PNG)
