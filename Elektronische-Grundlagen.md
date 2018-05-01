@@ -56,3 +56,4 @@ in der „Blindleistung“.
 ![](https://www.der-wirtschaftsingenieur.de/bilder/etechnik/leistungsdreieck.PNG)
 
 ## Bemerkungen
+* 1 W = 1 var = 1 VA
