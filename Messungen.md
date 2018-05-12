@@ -2,10 +2,10 @@
 Datum: 17.04.2018
 ### Was wurde gemessen
 Bei folgenden Verbrauchern wurde während 30-40 Sekunden jede Sekunde die Wirk-, Blind- und Scheinleistung gemessen.
-* Lampe mit 6W
-* Bügeleisen mit 1930-2300W
-* Wasserkocher mit 2000W und 0.75L Inhalt
-* Wasserkocher mit 2000W und 1.5L Inhalt
+* Lampe mit 6W Nennleistung
+* Bügeleisen mit 1930-2300W Nennleistung
+* Wasserkocher mit 2000W Nennleistung und 0.75L Inhalt 
+* Wasserkocher mit 2000W Nennleistung und 1.5L Inhalt
 
 ### Erkenntnisse
 Beim Bügeleisen und dem Wasserkocher ist die Blind- und Scheinleistung jeweils gleich und bei der Lampe fast gleich. Dies kann aus unserer Sicht nicht sein und ist wahrscheinlich ein Messfehler. Die Wirkleistung scheint einigermassen realistisch zu sein, wenn auch deutlich tiefer als jeweils auf dem Gerät vermerkt ist, nämlich ungefähr die Hälfte davon.
@@ -13,3 +13,21 @@ Beim Bügeleisen und dem Wasserkocher ist die Blind- und Scheinleistung jeweils 
 Momentan werden folgende Register aus dem EM340 ausgelesen: Wirkleistung P = 292 (0124h), Scheinleistung S = 294 (0126h), Blindleistung Q = 296 (0128h).
 
 Korrektur: es wurden die falschen Register ausgelesen, d.h. 290 anstatt 292, 292 anstatt 294 usw. Sobald das korrigiert wurde, kamen realistische Werte. Bspw. für das Bügeleisen eine Wirk- und Scheinleistung von 2023 W bzw. VA und keine Blindleistung.
+
+## 2. Messungen
+Datum: 11.05.2018
+### Was wurde gemessen
+Bei folgenden Verbrauchern wurde während 30-40 Sekunden jede Sekunde die Wirk-, Blind- und Scheinleistung gemessen.
+* Bügeleisen mit 1930-2300W Nennleistung
+* Wasserkocher mit 2000W Nennleistung und 1L Inhalt
+* Toaster mit 800W Nennleistung
+* Stabmixer mit 220W Nennleistung
+* Samsung TV
+* Nespresso-Maschine
+
+### Erkenntnisse
+Geräte wie TV, Laptop und Kaffeemaschine weisen extrem hohe Schwankungen bezüglich Wirk-, Schein- und Blindleistung auf. Dies wird bestimmt eine Herausforderung, solche Geräte automatisch zu erkennen. 
+
+Die anderen Geräte haben einen recht kontinuierlichen Leistungsverbrauch. Was jedoch eine Herausforderung darstellen könnte sind Geräte wie bspw. das Bügeleisen, welches bis zu einer bestimmten Temperatur aufheizt (und somit Wirk- und Scheinleistung aufweist) und dann automatisch für einige Sekunden ausschaltet (keine Wirk- und Scheinleistung mehr). Nach einiger Zeit schaltet es dann wieder ein usw.
+
+Geräte mit einem kontinuerlichen Leistungsverbrauch können wahrscheinlich schon allein durch Kombinatorik recht gut erkannt werden. Dazu erfassen wir für einen ersten Versuch zu jedem Gerät den Median für Wirk-, Schein- und Blindleistung sowie Stromverbrauch. Danach werden alle möglichen Kombinationen daraus berechnet und diejenige gewählt, die am nächsten bei den aktuell gemessenen Zählerdaten liegt. Dadurch kann festgestellt werden, welche Geräte momentan gerade am laufen sind.
