@@ -17,11 +17,13 @@ Korrektur: es wurden die falschen Register ausgelesen, d.h. 290 anstatt 292, 292
 ## 2. Messungen
 Datum: 11.05.2018
 ### Was wurde gemessen
-Bei folgenden Verbrauchern wurde während 30-40 Sekunden jede Sekunde die Wirk-, Blind- und Scheinleistung gemessen.
+Bei folgenden Verbrauchern wurde während 30-40 Sekunden jede Sekunde die Wirk-, Blind- und Scheinleistung gemessen sowie zusätzlich noch Spannung (in Volt) und Stromverbrauch (in Ampère).
 * Bügeleisen mit 1930-2300W Nennleistung
 * Wasserkocher mit 2000W Nennleistung und 1L Inhalt
 * Toaster mit 800W Nennleistung
 * Stabmixer mit 220W Nennleistung
+* Heizlüfter
+* Haarfön
 * Samsung TV
 * Nespresso-Maschine
 
