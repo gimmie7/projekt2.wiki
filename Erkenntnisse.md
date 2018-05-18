@@ -36,10 +36,20 @@ Die anderen Geräte haben einen recht kontinuierlichen Leistungsverbrauch. Was j
 Geräte mit einem kontinuerlichen Leistungsverbrauch können wahrscheinlich schon allein durch Kombinatorik recht gut erkannt werden. Dazu erfassen wir für einen ersten Versuch zu jedem Gerät den Median für Wirk-, Schein- und Blindleistung sowie Stromverbrauch. Danach werden alle möglichen Kombinationen daraus berechnet und diejenige gewählt, die am nächsten bei den aktuell gemessenen Zählerdaten liegt. Dadurch kann festgestellt werden, welche Geräte momentan gerade am laufen sind. Allerdings werden wir mit Kombinatorik allein wohl bald in ein Performance- oder Memoryproblem laufen. Mit 3 gibt es schon 7 Kombinationen, mit 4 Geräten schon 15 usw.
 
 ## Kombinatorik
-Aus den erfassten Zählerdaten haben wir für jedes Gerät eine Signatur erstellt. Dazu haben wir von der Wirk-, Schein- und Blindleistung sowie Stromverbrauch jeweils den Median genommen, um allfällige Ausreisser zu eliminieren.
+Aus den erfassten Zählerdaten haben wir für jedes Gerät eine Signatur erstellt (Samsung TV und Nespresso Maschine ausgeschlossen). Dazu haben wir von der Wirk-, Schein- und Blindleistung sowie Stromverbrauch jeweils den Median genommen, um allfällige Ausreisser zu eliminieren.
 
-Das Ziel ist, zu einem bestimmten Zeitpunkt feststellen zu können, welche Geräte gerade aktiv sind. Dazu wird der aktuell vom EM340 gemessene Totalverbrauch mit allen möglichen Kombinationen der Signaturen verglichen:
+Das Ziel ist es, zu einem bestimmten Zeitpunkt feststellen zu können, welche Geräte gerade aktiv sind. Dazu wird der aktuell vom EM340 gemessene Totalverbrauch mit allen möglichen Kombinationen der Signaturen verglichen:
 
 Differenz = |P_Total - P_Kombination| + |S_Total - S_Kombination| + |Q_Total - Q_Kombination| + |I_Total - I_Kombination|
 
 Die Gerätekombination, deren Differenz am nächsten bei 0 liegt, wird ausgewählt.
+
+### Ergebnisse
+Einzelne Geräte wurden alle erkannt => 100% Trefferquote.
+Kombinationen aus 2-3 Geräten wurden mehrheitlich auch erkannt.
+
+Genauere Ergebnisse folgen...
+
+### Erkenntnisse
+Die nicht erkannten Kombinationen führen wir darauf zurück, dass der einzeln gemessene Verbrauch eines Gerätes nicht zwingend gleich sein muss wie der Verbrauch, den das Gerät in Kombination mit anderen Geräten aufweist.
+Weiter fallen nicht alle Parameter gleich fest ins Gewicht. Der Stromverbrauch mit 2A verglichen mit der Wirkleistung von 1000W fällt somit praktisch nicht mehr ins Gewicht, obwohl er vielleicht gerade entscheidend sein könnte.
