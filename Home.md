@@ -5,7 +5,7 @@ Welcome to the projekt2 wiki!
 Nützliche Links zu Python, MinimalModbus etc.
 
 ### SIOT
-Url: https://siot.net:15640
-Mqtt Port: 1883
-Benutzer: mathias.rudolf@students.bfh.ch
-Siot Center: projekt2
+Url: https://siot.net:15640  
+Mqtt Port: 1883  
+Benutzer: mathias.rudolf@students.bfh.ch  
+Siot Center: projekt2  
